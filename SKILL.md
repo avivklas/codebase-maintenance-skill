@@ -19,7 +19,7 @@ Code alone does not always explain the "why" behind a feature. Maintaining up-to
 
 ## Instructions
 1. **Detect Changes:** Whenever you create or modify a module or feature, recognize that this documentation skill is triggered.
-2. **Locate or Create File:** Identify if a documentation file (e.g., `AGENTS.md` or `README.md`) already exists within that specific module's directory. If it does not exist, create it.
+2. **Locate or Create File:** The documentation should be coupled to the codebase tree and fit its structure. Identify if a documentation file (e.g., `AGENTS.md` or `README.md`) already exists within that specific directory of the edited file. If it does not exist, create it.
 3. **Generate/Update Business Details:** Document or update the business purpose of the module/feature. Include:
     - **Purpose:** Why does this module/feature exist?
     - **User Value:** What user problem does it solve?
